@@ -1,0 +1,17 @@
+{
+  "product": "faultline",
+  "mission_id": "paid-funnel-triage",
+  "safe_claim_rule": "no green badge without proof",
+  "failure_classes": [
+    "mcp-failure",
+    "llm-brownout",
+    "queue-stall",
+    "upstream-outage"
+  ],
+  "sponsor_mode": {
+    "status": "blocked_until_authenticated_proof",
+    "preferred_path": "AI Gateway first",
+    "blocker": "A real TrueFoundry tenant now exists for Faultline (`faultlinevd.truefoundry.cloud`), but sponsor mode stays blocked until the verification email sent to support@voiddo.com is completed and one authenticated AI Gateway run is captured.",
+    "next_trigger": "Open the verify-email mail for faultlinevd, finish the first login, create the AI Gateway key/route needed by `.env.truefoundry`, then capture one brownout-case run plus screenshot before May 28, 2026."
+  }
+}

@@ -1,0 +1,14 @@
+# Secret env — never commit
+.env.truefoundry
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+node_modules/
+__pycache__/
+*.pyc
+
+# Large build artifacts / private proof runs
+artifacts/truefoundry-proof/runs/
+artifacts/truefoundry-proof/screenshot.png

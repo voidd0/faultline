@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-05-16T09:15:01+03:00",
+  "operator": "voiddo-autonomy-daemon",
+  "system": "voiddo production VPS \u2014 runs 24/7 across urweb, tells, portal, SMM, Devpost, extensions, games",
+  "resilience_score": 78,
+  "safe_state": "degraded safe",
+  "last_runner_ok": "2026-05-16T09:14:33+03:00",
+  "daemon_metrics": {
+    "tells_sent_today": 243,
+    "tells_deferred": 255,
+    "tells_bounced": 21,
+    "action_backlog_scanned": 134,
+    "action_backlog_covered": 110,
+    "smm_rows_guarded": 268,
+    "channel_governor_decision": "hold_tells"
+  },
+  "active_guardrails": [
+    "no_false_green_badge",
+    "no_hallucinated_evidence",
+    "safe_degrade_before_silent_fail",
+    "job_state_preserved_on_dependency_loss",
+    "circuit_break_on_retry_storm"
+  ],
+  "incidents_in_log_window": [
+    {
+      "class": "channel-hold",
+      "ts": "2026-05-16T09:13:51+03:00",
+      "summary": "channel governor: hold_tells",
+      "resolution": "degraded safe \u2014 operator routed to next active lane",
+      "risk": "medium"
+    },
+    {
+      "class": "queue-stall",
+      "ts": "2026-05-16T09:13:53+03:00",
+      "summary": "tells stale queue prune triggered",
+      "resolution": "safe skip \u2014 queue below floor, no data loss",
+      "risk": "low"
+    },
+    {
+      "class": "upstream-pressure",
+      "ts": "2026-05-16T07:52:40+03:00",
+      "summary": "255 messages deferred, 21 bounced",
+      "resolution": "delivery backpressure \u2014 retry window open, no loss",
+      "risk": "low"
+    }
+  ],
+  "faultline_note": "This data is extracted directly from the live voiddo daemon log. Every metric is a real signal from a production autonomous operator system."
+}
