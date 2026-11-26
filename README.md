@@ -1,5 +1,9 @@
 # Faultline — Resilient Agent Console
 
+> **Archived.** This repository is our entry for the DevNetwork AI + ML 2026 hackathon (TrueFoundry Resilient Agents Challenge) in May 2026. The live demo links below no longer work, and the code is not maintained. It stays public as a record of what we built.
+>
+> What we work on now: data scrapers on the Apify Store ([voiddo.com/scrapers](https://voiddo.com/scrapers/?src=gh)), data to order ([voiddo.com/data](https://voiddo.com/data/?src=gh)) and small command line tools ([voiddo.com/packages](https://voiddo.com/packages/?src=gh)).
+
 **DevNetwork AI + ML 2026 Hackathon · TrueFoundry: Resilient Agents Challenge**
 
 > An autonomous operator console that shows the system choosing a safe failure mode instead of pretending the job succeeded.
